@@ -90,7 +90,7 @@ pip install transformers optimum[onnxruntime] torch fastapi uvicorn
 Clone the repository
 
 ```bash
-git clone https://github.com/sarayusapa/t5_Grammarator.git
+git clone https://github.com/Hritshhh/T5_Grammarator.git
 ```
 
 ## Choose Model
