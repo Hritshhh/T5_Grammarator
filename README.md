@@ -98,7 +98,7 @@ git clone https://github.com/Hritshhh/T5_Grammarator.git
 Navigate to the following directory:
 
 ```bash
-cd t5_Grammarator/app/
+cd T5_Grammarator/app/
 ```
 
 You can run either the **Full Fine-Tuned model** or the **Adapter-based models (LoRA / QLoRA)**, depending on your preference.
